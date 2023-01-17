@@ -37,7 +37,7 @@ Kone on metsän ensimmäinen kotrolleri. Siinä on seuraavat roolit
 
 ADDS:n asetukset ovat seuraavat:
 
-´´´powershell
+```powershell
 #
 # Windows PowerShell script for AD DS Deployment
 #
@@ -55,7 +55,17 @@ Install-ADDSForest `
 -NoRebootOnCompletion:$false `
 -SysvolPath "C:\Windows\SYSVOL" `
 -Force:$true
-´´´
+```
+
+AD-asennus luo myös DNS-palvelimen siihen lisätään **forwarder**-asetukset:
+
+```
+UseRootHint        : True
+Timeout(s)         : 3
+EnableReordering   : True
+IPAddress          : {10.66.0.2, 10.66.0.3}
+ReorderedIPAddress : {10.66.0.2, 10.66.0.3}
+```
 
 ## JTAD2
 
