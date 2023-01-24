@@ -61,6 +61,15 @@ AD:n palautuksen salasana: **Q2werty**
 AD-asennus luo myös DNS-palvelimen siihen lisätään **forwarder**-asetukset luokan DNS-palvelimiin.
 Forwarder-palvelimina toimivat Rasekon sisäiset DNS-palvelimet:
 
+Manuaalisesti rekisteröidyt osoitteet:
+
+| DNS-nimi | IP-osoite |
+|---|---|
+jtad1 | 192.168.192.10
+jtad2 | 192.168.192.11
+linuxtesti | 192.168.192.60
+postgresql | 192.168.192.50
+
 ```
 UseRootHint        : True
 Timeout(s)         : 3
