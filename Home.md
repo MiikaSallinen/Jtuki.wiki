@@ -70,6 +70,25 @@ jtad2 | 192.168.192.11
 linuxtesti | 192.168.192.60
 postgresql | 192.168.192.50
 
+#PostgreSQL-tietokantapalvelin
+**ADMINWS**-koneeseen on asennettu PostgreSQL 15 **ED6**-jakeluna. Palvelimeen tehtiin seuraavat asetukset:
+
+* Datahakemisto: `C:\Program Files\PostgreSQL\15\data`
+* Windows-palvelutunnus postgresql
+* Pääkäyttäjä postgres
+* Salasana Q2werty
+* TCP-portti 5432
+* PGBouncer-portti 6432
+* PGagentti
+* PostGIS-laajennus
+* Ajurit: JDBC, ODBC 64 b sekä .net
+
+Palvelua varten DNS-palvelimelle luotiin aliastietue `postgresql.sysmaintenance.intra`
+
+Palvelimeen sallitaan liikenne kaikista verkon `192.168.192.0/24` osoitteista. Windows-palomuuriin on tehty sääntö, joka sallii liikenteen TCP-porttiin 5432 kaikista IP-osoitteista.
+
+Yhteyksien sallimiseksi `pg_hba.conf`
+
 ```
 UseRootHint        : True
 Timeout(s)         : 3
